@@ -3,7 +3,7 @@
   "$schema": "../node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
   "prefix": "app",
-  "sourceRoot": "virteex-web/src",
+  "sourceRoot": "apps/virteex-web/virteex-web/src",
   "tags": [],
   "targets": {
     "build": {
@@ -11,18 +11,18 @@
       "outputs": ["{options.outputPath}"],
       "options": {
         "outputPath": "dist/virteex-web",
-        "index": "virteex-web/src/index.html",
-        "main": "virteex-web/src/main.ts",
+        "index": "apps/virteex-web/virteex-web/src/index.html",
+        "main": "apps/virteex-web/virteex-web/src/main.ts",
         "polyfills": ["zone.js"],
-        "tsConfig": "virteex-web/tsconfig.app.json",
+        "tsConfig": "apps/virteex-web/virteex-web/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
         "assets": [
           {
             "glob": "**/*",
-            "input": "virteex-web/public"
+            "input": "apps/virteex-web/virteex-web/public"
           }
         ],
-        "styles": ["virteex-web/src/styles.scss"]
+        "styles": ["apps/virteex-web/virteex-web/src/styles.scss"]
       },
       "configurations": {
         "production": {
@@ -77,8 +77,8 @@
       "executor": "@nx/jest:jest",
       "outputs": ["{projectRoot}/test-output/jest/coverage"],
       "options": {
-        "jestConfig": "virteex-web/jest.config.cts",
-        "tsConfig": "virteex-web/tsconfig.spec.json"
+        "jestConfig": "apps/virteex-web/virteex-web/jest.config.js",
+        "tsConfig": "apps/virteex-web/virteex-web/tsconfig.spec.json"
       }
     },
     "serve-static": {
