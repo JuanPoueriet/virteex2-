@@ -4,13 +4,16 @@
   "files": [],
   "references": [
     {
-      "path": "./virteex-api-e2e"
+      "path": "./apps/virteex-api/virteex-api-e2e"
     },
     {
-      "path": "./virteex-api"
+      "path": "./apps/virteex-web/virteex-web-e2e"
     },
     {
-      "path": "./virteex-web-e2e"
+      "path": "./apps/virteex-api/virteex-api"
+    },
+    {
+      "path": "./apps/virteex-web/virteex-web"
     }
   ]
 }
