@@ -2,5 +2,15 @@
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
   "files": [],
-  "references": []
+  "references": [
+    {
+      "path": "./virteex-api-e2e"
+    },
+    {
+      "path": "./virteex-api"
+    },
+    {
+      "path": "./virteex-web-e2e"
+    }
+  ]
 }
